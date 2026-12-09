@@ -16,9 +16,12 @@ jobs:
         with:
           channel: stable
       - run: flutter create --platforms=android --org iq.kunuz --project-name kunuz_iraq .
-      - name: Add internet permission
+      - name: Prepare files
         run: |
-          sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <application|' android/app/src/main/AndroidManifest.xml
+          mkdir -p lib
+          for f in main.dart cloud.dart; do if [ -f "$f" ]; then mv -f "$f" "lib/$f"; fi; done
+          pip install pillow
+          python3 prepare.py
       - run: flutter pub get
       - run: flutter build apk --release --dart-define=SUPABASE_URL=${{ secrets.SUPABASE_URL }} --dart-define=SUPABASE_ANON_KEY=${{ secrets.SUPABASE_ANON_KEY }}
       - uses: actions/upload-artifact@v4
