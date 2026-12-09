@@ -1,0 +1,2586 @@
+[
+ {
+  "name": "بغداد",
+  "levels": [
+   {
+    "types": 4,
+    "moves": 20,
+    "goals": {
+     "0": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 4,
+    "moves": 20,
+    "goals": {
+     "1": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 4,
+    "moves": 20,
+    "goals": {
+     "2": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 4,
+    "moves": 20,
+    "goals": {
+     "3": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 4,
+    "moves": 20,
+    "goals": {
+     "0": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "4": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 25,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 29,
+    "goals": {
+     "4": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "بابل",
+  "levels": [
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "0": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "1": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "2": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "3": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "4": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "4": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 24,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 28,
+    "goals": {
+     "4": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "كربلاء",
+  "levels": [
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "0": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "1": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "2": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "3": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "4": 13
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 5,
+    "moves": 23,
+    "goals": {
+     "4": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 23,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 23,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 23,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 23,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 27,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "النجف",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "5": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 26,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "القادسية",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 25,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "المثنى",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "5": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 20,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 24,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "ذي قار",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "2": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 19,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 23,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "ميسان",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "5": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 18,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 22,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "البصرة",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 9
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 9
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 9
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 9
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 9
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "واسط",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "ديالى",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "صلاح الدين",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "كركوك",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 10
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "نينوى",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "الأنبار",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "دهوك",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 11
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "أربيل",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "السليمانية",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "5": 6,
+     "0": 6,
+     "1": 6
+    },
+    "boss": true
+   }
+  ]
+ },
+ {
+  "name": "حلبجة",
+  "levels": [
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 12
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "2": 6,
+     "3": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "3": 6,
+     "4": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "4": 6,
+     "5": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "5": 6,
+     "0": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "0": 6,
+     "1": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 17,
+    "goals": {
+     "1": 6,
+     "2": 6
+    },
+    "boss": false
+   },
+   {
+    "types": 6,
+    "moves": 21,
+    "goals": {
+     "2": 6,
+     "3": 6,
+     "4": 6
+    },
+    "boss": true
+   }
+  ]
+ }
+]
