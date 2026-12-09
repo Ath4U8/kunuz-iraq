@@ -1,0 +1,11 @@
+create table players(id uuid primary key references auth.users on delete cascade, name text default 'لاعب', province text, created_at timestamptz default now());
+create table progress(player_id uuid primary key references players on delete cascade, levels_done int default 0, stars int default 0, updated_at timestamptz default now());
+create table daily_gifts(player_id uuid references players on delete cascade, gift_date date default current_date, reward text not null, primary key(player_id, gift_date));
+alter table players enable row level security;
+alter table progress enable row level security;
+alter table daily_gifts enable row level security;
+create policy "own player" on players for all using (auth.uid()=id) with check (auth.uid()=id);
+create policy "own progress" on progress for all using (auth.uid()=player_id) with check (auth.uid()=player_id);
+create policy "own gifts" on daily_gifts for all using (auth.uid()=player_id) with check (auth.uid()=player_id);
+create view leaderboard as select pl.name, pl.province, pr.stars, pr.levels_done from progress pr join players pl on pl.id=pr.player_id order by pr.stars desc, pr.levels_done desc limit 100;
+grant select on leaderboard to anon, authenticated;
