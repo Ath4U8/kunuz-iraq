@@ -56,4 +56,41 @@ class Cloud {
       await _c.from('daily_gifts').insert({'player_id': id, 'reward': 'life'});
     } catch (_) {}
   }
+
+  // --- ربط شلونكم: جديد، ما يمس القديم ---
+
+  static Future<String?> loadLinked() async {
+    if (!ok) return null;
+    try {
+      final id = _c.auth.currentUser!.id;
+      final r = await _c.from('players').select('shlonkom_username').eq('id', id).maybeSingle();
+      if (r == null) return null;
+      final v = r['shlonkom_username'];
+      if (v == null) return null;
+      return (v as String).isEmpty ? null : v as String;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  static Future<bool> linkShlonkom(String username) async {
+    if (!ok) return false;
+    try {
+      final clean = username.trim().toLowerCase().split('@').first;
+      if (clean.isEmpty) return false;
+      final id = _c.auth.currentUser!.id;
+      await _c.from('players').upsert({'id': id, 'shlonkom_username': clean});
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  static Future<void> unlinkShlonkom() async {
+    if (!ok) return;
+    try {
+      final id = _c.auth.currentUser!.id;
+      await _c.from('players').update({'shlonkom_username': null}).eq('id', id);
+    } catch (_) {}
+  }
 }
