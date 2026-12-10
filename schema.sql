@@ -1,4 +1,4 @@
-create table players(id uuid primary key references auth.users on delete cascade, name text default 'لاعب', province text, created_at timestamptz default now());
+create table players(id uuid primary key references auth.users on delete cascade, name text default 'لاعب', province text, shlonkom_username text unique, created_at timestamptz default now());
 create table progress(player_id uuid primary key references players on delete cascade, levels_done int default 0, stars int default 0, updated_at timestamptz default now());
 create table daily_gifts(player_id uuid references players on delete cascade, gift_date date default current_date, reward text not null, primary key(player_id, gift_date));
 alter table players enable row level security;
