@@ -1,7 +1,7 @@
 name: kunuz_iraq
 description: كنوز العراق - مغامرات كنوش
 publish_to: 'none'
-version: 1.1.0+2
+version: 1.2.0+3
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
@@ -11,11 +11,9 @@ dependencies:
     sdk: flutter
   supabase_flutter: ^2.5.0
   shared_preferences: ^2.2.0
+  audioplayers: ^6.1.0
 
 flutter:
   uses-material-design: true
   assets:
-    - assets/levels.json
-    - assets/knosh_idle.png
-    - assets/knosh_wave.png
-    - assets/knosh_face.png
+    - assets/
